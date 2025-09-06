@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pistas Musicales – SAMUEL MAYORGA</title>
+  <meta name="description" content="Compra pistas musicales producidas por SAMUEL MAYORGA - Estándar, Avanzada y Premium. Servicios adicionales: cambio de tono y quitar instrumentos."/>
+  <style>
+    :root{
+      --accent:#f5b942;
+      --card-bg: rgba(0,0,0,0.75);
+      --muted:#cfcfcf;
+      --green:#4caf50;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1583297317672-f4de23bf3a5c?auto=format&fit=crop&w=1920&q=80')
+        center/cover fixed no-repeat;
+      color:#fff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding-bottom:60px;
+    }
+    header{
+      max-width:var(--max-width);
+      margin:24px auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:14px 18px;
+      background: rgba(0,0,0,0.55);
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.5);
+      backdrop-filter: blur(4px);
+    }
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    .logo .mark{
+      width:46px;height:46px;border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),#e08b2a);
+      display:flex;align-items:center;justify-content:center;color:#000;font-weight:700;font-size:20px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.35);
+    }
+    .logo .text{
+      font-weight:800;
+      font-size:18px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .hero-title{ text-align:right; }
+    .hero-title h1{ margin:0;font-size:18px; color:var(--accent); }
+    .hero-title p{ margin:2px 0 0 0; color:var(--muted); font-size:13px; }
+    .container{ max-width:var(--max-width); margin:22px auto; padding:0 18px; }
+    .grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:18px; }
+    .card{
+      background:var(--card-bg);
+      padding:18px;
+      border-radius:12px;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.5);
+      transition: transform .22s ease, box-shadow .22s ease;
+    }
+    .card:hover{ transform: translateY(-6px); box-shadow:0 18px 36px rgba(0,0,0,0.6); }
+    .card h3{ margin:0 0 6px 0; color:var(--accent); font-size:18px;}
+    .card p{ margin:6px 0; color:var(--muted); font-size:14px; line-height:1.4; }
+    .price{ font-weight:800; color:var(--green); margin-top:8px; font-size:16px; }
+    .btn{
+      display:inline-block;
+      margin-top:12px;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      background:var(--accent);
+      color:#000;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    }
+    .btn.small{ padding:8px 10px; font-size:14px; border-radius:8px; }
+    .services{ margin-top:14px; color:var(--muted); font-size:14px; }
+    .services li{ margin:8px 0; }
+    footer{
+      max-width:var(--max-width);
+      margin:28px auto 80px;
+      padding:18px;
+      border-radius:10px;
+      background: rgba(0,0,0,0.55);
+      color:#bdbdbd;
+      text-align:center;
+      font-size:14px;
+    }
+    @media (max-width:520px){
+      header{ flex-direction:column; align-items:flex-start; gap:10px; }
+      .hero-title{ text-align:left; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="mark">SM</div>
+      <div class="text">SAMUEL MAYORGA</div>
+    </div>
+    <div class="hero-title">
+      <h1>Pistas Musicales</h1>
+      <p>Estándar • Avanzada • Premium — Pedidos vía WhatsApp</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <h3>Pista Estándar</h3>
+        <p><strong>Incluye:</strong> mezcla de instrumentos + instrumental sin voz.</p>
+        <div class="price">$50.000</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573506280787?text=Hola%20SAMUEL%2C%20quiero%20comprar%20la%20Pista%20Estándar%20(%2450.000).">
+          Comprar por WhatsApp
+        </a>
+      </article>
+      <article class="card">
+        <h3>Pista Avanzada</h3>
+        <p><strong>Incluye:</strong> mezcla de instrumentos + instrumental sin voz + masterización.</p>
+        <div class="price">$100.000</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573506280787?text=Hola%20SAMUEL%2C%20quiero%20comprar%20la%20Pista%20Avanzada%20(%24100.000).">
+          Comprar por WhatsApp
+        </a>
+      </article>
+      <article class="card">
+        <h3>Pista Premium</h3>
+        <p><strong>Incluye:</strong> mezcla de instrumentos + instrumental sin voz + masterización + segunda voz.</p>
+        <div class="price">$150.000</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573506280787?text=Hola%20SAMUEL%2C%20quiero%20comprar%20la%20Pista%20Premium%20(%24150.000).">
+          Comprar por WhatsApp
+        </a>
+      </article>
+    </section>
+    <section style="margin-top:20px;">
+      <div class="card">
+        <h3>Otros servicios</h3>
+        <ul class="services">
+          <li>• Cambio de tono de la pista</li>
+          <li>• Quitar algún instrumento no deseado</li>
+        </ul>
+        <a class="btn small" target="_blank"
+           href="https://wa.me/573506280787?text=Hola%20SAMUEL%2C%20quiero%20consultar%20otros%20servicios%20(cambio%20de%20tono%20o%20quitar%20instrumento).">
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div>© 2025 <strong>SAMUEL MAYORGA</strong> — Producción Musical</div>
+    <div style="margin-top:6px;color:#9e9e9e;font-size:13px;">
+      WhatsApp: <a href="https://wa.me/573506280787" style="color:var(--accent);text-decoration:none">+57 350 6280 787</a>
+    </div>
+  </footer>
+</body>
+</html>
